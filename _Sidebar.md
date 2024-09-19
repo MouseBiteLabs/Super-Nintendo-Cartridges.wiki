@@ -1,19 +1,19 @@
 # General Information
-[[Overview]]     
-[[Game Compatibility]]
-[Discord Server](https://discord.gg/Y5aDvCcpbX)
+[[Overview]]                                     
+[[Game Compatibility]]                           
+[Discord Server](https://discord.gg/Y5aDvCcpbX)   
 
 # How to Program Games
-[[Preparing the ROM]]
-[[Using the OSCR]]        
-[[Using the T48]]
-[[Programming the SuperCIC]]       
+[[Preparing the ROM]]                           
+[[Using the OSCR]]                                   
+[[Using the T48]]                           
+[[Programming the SuperCIC]]                                  
 
 # How to Order PCBs   
-[[Ordering from JLCPCB]]   
-[[Ordering from PCBWay]]  
+[[Ordering from JLCPCB]]                              
+[[Ordering from PCBWay]]                             
 
 # Example PCBs
-[[Advanced Flash]]
-[[Advanced Flash (LoROM)]]
-[[Advanced Flash (HiROM)]]
+[[Advanced Flash]]                           
+[[Advanced Flash (LoROM)]]                           
+[[Advanced Flash (HiROM)]]                           
