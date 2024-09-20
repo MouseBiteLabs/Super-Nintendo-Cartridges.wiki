@@ -1,6 +1,7 @@
 # General Information
 [[Overview]]                                     
-[[Game Compatibility]]                           
+[[Game Compatibility]]             
+[[Troubleshooting Tips]]                                                                  
 [Discord Server](https://discord.gg/Y5aDvCcpbX)   
 
 # How to Program Games
