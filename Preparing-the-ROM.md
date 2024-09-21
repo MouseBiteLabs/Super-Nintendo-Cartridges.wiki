@@ -14,7 +14,7 @@ Use the ROM Utility to remove the header from your ROM file. Some ROMs will alre
 
 ## Example Screenshot
 
-My patched ROM after I removed the header. "Remove Header" button boxed in red. If you cannot click it, your ROM does not have a header.
+Here's a screenshot of the Utility with my patched ROM after I removed the header loaded in. "Remove Header" button boxed in red. If you cannot click it, your ROM does not have a header.
 
 ![image](https://github.com/user-attachments/assets/cb6a91bf-7744-4fa7-befa-10e3f6683ea0)
 
