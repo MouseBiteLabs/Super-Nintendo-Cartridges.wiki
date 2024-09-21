@@ -8,11 +8,11 @@ You need to enable the "Flashrom Programmer for repro carts" options in the Conf
 
 Just remove the "//" before each of these lines to enable them. Make sure the rest of the config options are correct, then upload them to your OSCR.
 
-# Step 1: Load ROM onto SD Card (if Required)
+# Step 1: Load ROM/Save onto SD Card (if Required)
 
-If you have a ROM from a game you dumped with the OSCR, you won't have to do this step. But if you have a <a href="https://github.com/MouseBiteLabs/Super-Nintendo-Cartridges/wiki/Preparing-the-ROM">ROM file that you had to prepare</a> you will need to load it onto your SD card for the OSCR.
+If you have a ROM from a game you dumped with the OSCR, you won't have to do this step. But if you have a <a href="https://github.com/MouseBiteLabs/Super-Nintendo-Cartridges/wiki/Preparing-the-ROM">ROM file that you had to prepare</a> you will need to load it onto your SD card for the OSCR. You can also take this opportunity to load any save file you have for the game onto the SD card as well, if you have one.
 
-Once you've done so, put the SD card into the OSCR.
+Once you've done so, put the SD card into the OSCR and turn it on.
 
 # Step 2: Configure your Flash Board
 
@@ -37,3 +37,7 @@ You will now be given this menu:
 For the Advanced Flash boards, you should use the 1x 2MB, 2x 2MB, or 4x 2MB options depending on how large your game is. The 4MB and 8MB options are not for this board.
 
 Now, just navigate to where you saved your ROM file, and flash it to the board. It may take a while to program. If at any point the programming hangs at "Writing flash", your cart may not be placed in the socket properly, or you may have a soldering issue somewhere on your cartridge.
+
+# Step 4: Program the RAM (Optional)
+
+If you have save data you want to load onto the cartridge, navigate to Super Nintendo/SFC > SNES/SFC cartridge > Write Save, then select the location you have the save data stored.
