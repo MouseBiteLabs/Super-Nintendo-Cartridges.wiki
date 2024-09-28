@@ -35,3 +35,11 @@ Some emulators want the ROM to have a correct checksum, but a SNES console won't
 You *ONLY* need to do this if your game is larger than 16 Mbit (2 MByte) and are programming M29F160 EEPROMs separately to solder onto your cartridge PCB. If you are using the OSCR to program your game, you **DO NOT** need to do this.
 
 All you need to do is use the "Split ROM" function boxed in purple in the above screenshot. You will get pop ups with the ROM segments and their names, which you can use with your programmer to load onto the chips.
+
+# Next Steps
+
+Use the sidebar to navigate to the other sections for programming with your prepared ROM, or use these links:
+
+[[Using the OSCR]]                                   
+
+[[Using the T48]]    
