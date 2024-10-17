@@ -1,3 +1,5 @@
 Programming M29F160 chips with the standalone <a href="https://xgecu.myshopify.com/products/xgecu-new-t48-tl866-3gprogrammer-v12-01-support-28000-ics-for-spi-nor-nand-flash-emmc-bga153-162-169-100-221-tsop-sop-plcc">T48 programmer</a> is pretty straightforward. You will need the <a href="https://xgecu.myshopify.com/products/100-original-xgecu-adp_f48_ex-1-tsop48-special-adapter-for-nor-flash-only-use-on-t48-tl866-3g-programmer">TSOP48 adapter</a> to program, though. Just place the chip in the adapter, load the ROM file in the programming software, and flash the chip.
 
 ![image](https://github.com/user-attachments/assets/f264b5b0-e4c3-4922-8ca1-7b7120021cca)
+
+Remember to mark your chips if you need multiple ones, i.e. two chips for a 4 MB game (see <a href="https://github.com/MouseBiteLabs/Super-Nintendo-Cartridges/wiki/Preparing-the-ROM">Preparing the ROM</a> for information about file splitting). Don't mix the order up!
