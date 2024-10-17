@@ -40,6 +40,6 @@ All you need to do is use the "Split ROM" function boxed in purple in the above 
 
 Use the sidebar to navigate to the other sections for programming with your prepared ROM, or use these links:
 
-[[Using the OSCR]]                                   
+[[Using the OSCR (Flash Boards)]]                                   
 
-[[Using the T48]]    
+[[Using the T48 (Flash Boards)]]    
