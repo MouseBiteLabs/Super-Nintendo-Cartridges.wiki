@@ -43,3 +43,5 @@ Use the sidebar to navigate to the other sections for programming with your prep
 [[Using the OSCR (Flash Boards)]]                                   
 
 [[Using the T48 (Flash Boards)]]    
+
+[[Programming UV EPROMs]]   
