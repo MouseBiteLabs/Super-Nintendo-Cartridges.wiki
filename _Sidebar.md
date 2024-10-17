@@ -7,7 +7,7 @@
 # How to Program Games
 [[Preparing the ROM]]                           
 [[Using the OSCR (Flash boards)]]                                   
-[[Using the T48 (Flash boards)]]
+[[Using the T48 (Flash boards)]]                           
 [[Programming UV EPROMs]]                           
 [[Programming the SuperCIC]]                                  
 
