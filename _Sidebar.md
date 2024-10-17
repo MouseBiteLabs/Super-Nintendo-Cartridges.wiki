@@ -18,6 +18,6 @@
 # Example PCBs
 [[Advanced Flash]]                           
 [[Advanced Flash (LoROM)]]                           
-[[Advanced Flash (HiROM)]]
-[[Advanced UV]]
+[[Advanced Flash (HiROM)]]                           
+[[Advanced UV]]                           
 [[Basic UV]]                           
