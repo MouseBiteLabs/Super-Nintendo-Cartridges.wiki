@@ -1,4 +1,4 @@
-**NOTE: This only works for the Advanced Flash cartridges (Type A memory). It will not work for the UV cartridges.**
+**NOTE: This only works for the Advanced Flash cartridges (Type A memory). It will not work for the UV cartridges.** This will also require you have finished assembling your cartridge before flashing will work.
 
 Please visit the <a href="https://github.com/sanni/cartreader/wiki/Overview">OSCR wiki</a> for general instructions on how to set up and use the dumper. The following more specified instructions were written using release V14.3, which was released on August 16, 2024.
 
