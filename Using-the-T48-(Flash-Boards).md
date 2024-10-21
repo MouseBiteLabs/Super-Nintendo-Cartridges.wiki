@@ -2,4 +2,10 @@ Programming M29F160 chips with the standalone <a href="https://xgecu.myshopify.c
 
 ![image](https://github.com/user-attachments/assets/f264b5b0-e4c3-4922-8ca1-7b7120021cca)
 
+Be sure you have selected the proper chip in the Select IC drop down menu.
+
+![image](https://github.com/user-attachments/assets/9b7451f1-5312-4571-86dc-6672c940b55a)
+
+
 Remember to mark your chips if you need multiple ones, i.e. two chips for a 4 MB game (see <a href="https://github.com/MouseBiteLabs/Super-Nintendo-Cartridges/wiki/Preparing-the-ROM">Preparing the ROM</a> for information about file splitting). Don't mix the order up!
+
