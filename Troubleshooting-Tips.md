@@ -1,1 +1,19 @@
-Coming soon.
+# Issue: Red power LED on SNES does not turn on
+
+You likely have a short circuit somewhere on the cartridge. And/or, you put a part in upside down or backwards. Every part, other than resistors and capacitors, **MUST** be placed in the correct orientation.
+
+Make especially sure your ROM chips (U8, U9, U12, and U13) are in the correct orientation. It is easy to accidentally place them incorrectly, because they appear to be "upside-down" when placed properly.
+
+# Issue: Black screen when powering the SNES on
+
+Well, this can be pretty much anything from a misplaced or missing part, a switch in the wrong position, a misprogrammed ROM chip, or commonly a misprogrammed SuperCIC.
+
+If you have a modern television that displays "No Signal" when the game is not on, and it *remains* "No Signal" even after the power is turned on, then the PIC12F629 might not be programmed correctly with the SuperCIC code. This is the case on my television. If it's a misprogrammed ROM, then the "No Signal" message goes away but the screen stays black. I also have a Retrotink 2X-Mini the SNES is plugged into - the LED will go yellow if the CIC is read properly, but will stay green if it does not. That can be another clue.
+
+# Issue: My game won't save
+
+Check to make sure you have the switches/jumpers in the correct position to get your game the correct amount of RAM space.
+
+Check your coin cell battery voltage - it should read 3V or higher if it's fully charged. Sometimes, off-brand coin cell batteries will arrive nearly or completely dead. This has been the case for me in the past. I recommend only buying new parts from reputable sellers to reduce headaches.
+
+Also check the current coming out of the battery by measuring the voltage across R1 (see the repositories for more information on how to do this).
