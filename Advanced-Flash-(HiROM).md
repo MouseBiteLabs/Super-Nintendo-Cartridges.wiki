@@ -8,7 +8,7 @@
 
 ![image](https://github.com/user-attachments/assets/6e7b5a60-0e70-4a3c-a63a-6a89cb00c966)
 
-# Example 3: 8 MB ROM (ExLoROM), 128 KB RAM (set to behave like 8 KB RAM with SW2)
+# Example 3: 8 MB ROM (ExHiROM), 128 KB RAM (set to behave like 8 KB RAM with SW2)
 
 ![image](https://github.com/user-attachments/assets/360baba3-e322-4165-82cd-849e531a379d)
 
