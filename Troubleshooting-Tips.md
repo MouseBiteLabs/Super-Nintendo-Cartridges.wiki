@@ -1,3 +1,5 @@
+I will update these with common issues that I come across as more people build and test games.
+
 # Issue: Red power LED on SNES does not turn on
 
 You likely have a short circuit somewhere on the cartridge. And/or, you put a part in upside down or backwards. Every part, other than resistors and capacitors, **MUST** be placed in the correct orientation.
