@@ -12,7 +12,7 @@ On the Flash boards, make especially sure your ROM chips (U8, U9, U12, and U13) 
 
 Well, this can be pretty much anything from a misplaced or missing part, a switch in the wrong position, a misprogrammed ROM chip, or commonly a misprogrammed SuperCIC.
 
-If you have a modern television that displays "No Signal" when the game is not on, and it *remains* "No Signal" even after the power is turned on, then the PIC12F629 might not be programmed correctly with the SuperCIC code. This is the case on my television. If it's a misprogrammed ROM, then the "No Signal" message goes away but the screen stays black. I also have a Retrotink 2X-Mini the SNES is plugged into - the LED will go yellow if the CIC is read properly, but will stay green if it does not. That can be another clue.
+If you have a modern television that displays "No Signal" when the game is not on, and it *remains* "No Signal" even after the power is turned on, then the PIC12F629 might not be programmed correctly with the SuperCIC code. This is the case on my television. If the PIC is programmed correctly but the ROM is not, then the "No Signal" message goes away but the screen stays black. I also have a Retrotink 2X-Mini the SNES is plugged into - the LED will go yellow if the CIC is read properly, but will stay green if it does not. That can be another clue.
 
 # Issue: My game won't save
 
