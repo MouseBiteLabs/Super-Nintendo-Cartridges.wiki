@@ -19,5 +19,5 @@
 [[Advanced Flash]]                           
 [[Advanced Flash (LoROM)]]                           
 [[Advanced Flash (HiROM)]]                           
-[Advanced UV](https://mousebitelabs.com/2020/07/08/multi-function-snes-reproduction-board-guide/)                           
+[[Advanced UV]]               
 [Basic UV](https://mousebitelabs.com/2019/08/12/how-to-make-a-snes-reproduction-cartridge-quick-guide/)                          
