@@ -8,7 +8,7 @@
 [[Using the OSCR (Flash Boards)]]      
 [[Using the SNESxFlasher (Flash Boards)]]                             
 [[Using the T48 (Flash Boards)]]                           
-[Programming UV EPROMs](https://mousebitelabs.com/2017/09/14/how-to-make-a-snes-reproduction-cartridge/)                          
+[[Programming UV EPROMs]]                          
 [[Programming the SuperCIC]]                                  
 
 # How to Order PCBs   
