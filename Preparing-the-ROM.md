@@ -30,7 +30,7 @@ Some emulators want the ROM to have a correct checksum, but a SNES console won't
 
 # Step 5: Split the ROM (if Required)
 
-If you are using the OSCR to program a Flashable cartridge, you **DO NOT** need to do this. But if you are programming individual chips, and your ROM does not fit on one EPROM/EEPROM, then you will need to split the ROM into sections equal in size to the chips you are using. So for example, a 4 MB game will fit on 2x M29F160 chips, a 6 MB game fits on 2x 27C322 chips, etc.
+If you are using the OSCR to program a Flashable cartridge, you **DO NOT** need to do this. But if you are programming individual chips, and your ROM does not fit on one EPROM/EEPROM, then you will need to split the ROM into sections equal in size to the chips you are using. So for example, a 4 MB game will fit on 2x M29F160 chips, a 6 MB game fits on 2x 27C322 chips, etc. (Note: If the option to split your game into segments tops out at 16 Mbit (2 MB), and you want 4 MB halves, then you need to first expand the ROM by clicking the "Expand ROM" button.)
 
 All you need to do is use the "Split ROM" function boxed in purple in the above screenshot. You will get pop ups with the ROM segments and their names, which you can use with your programmer to load onto the chips.
 
