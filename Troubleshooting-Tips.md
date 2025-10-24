@@ -21,3 +21,5 @@ Check to make sure you have the switches/jumpers in the correct position to get 
 Check your coin cell battery voltage - it should read 3V or higher if it's fully charged. Sometimes, off-brand coin cell batteries will arrive nearly or completely dead. This has been the case for me in the past. I recommend only buying new parts from reputable sellers to reduce headaches.
 
 Also check the current coming out of the battery by measuring the voltage across R1 (see the repositories for more information on how to do this).
+
+Finally, for the UV boards, check the polarity of the NPN transistor to make sure it's in the correct way. This includes checking the datasheet for the specific part you are using.
