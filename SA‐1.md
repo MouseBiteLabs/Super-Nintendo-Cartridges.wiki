@@ -21,6 +21,6 @@
 
 ![FRONT](https://github.com/user-attachments/assets/3c0386b7-d8de-4d58-a009-a3e5734aff60)
 
-# 4MB ROM, No External SRAM, IRAM w/ Battery (SHVC-1L0B-xx)
+# 4MB ROM, No External SRAM, Battery (SHVC-1L0B-xx)
 
 ![FRONT](https://github.com/user-attachments/assets/2f87a4e5-edb4-44f7-a682-56c28e25c492)
