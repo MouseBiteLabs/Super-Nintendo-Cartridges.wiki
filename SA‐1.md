@@ -23,6 +23,4 @@
 
 # 4MB ROM, No External SRAM, IRAM w/ Battery (SHVC-1L0B-xx)
 
-![FRONT](https://github.com/user-attachments/assets/59ac793e-57bf-448a-9447-d0fad47bd06c)
-
-
+![FRONT](https://github.com/user-attachments/assets/2f87a4e5-edb4-44f7-a682-56c28e25c492)
