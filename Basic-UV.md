@@ -8,15 +8,33 @@ Not shown here are examples using my <a href="https://github.com/MouseBiteLabs/R
 
 ## 27C160, LoROM, No RAM
 
+![image](https://github.com/user-attachments/assets/6c66f919-adcc-4106-9c3d-6d33ac3e6e07)
+![image](https://github.com/user-attachments/assets/bc0decda-be00-46a6-a418-d3d769454fbf)
+
 ## 27C160, HiROM, No RAM
+
+![image](https://github.com/user-attachments/assets/b3a99fa2-4626-4876-b2a8-94a0f837ea52)
+![image](https://github.com/user-attachments/assets/71ee83de-a9eb-44ed-b5f9-0c8f3c2d93bb)
 
 ## 27C160, LoROM, RAM (256K or lower)
 
+![image](https://github.com/user-attachments/assets/f9ee9e66-8e9f-48f6-a81a-8184354abfed)
+![image](https://github.com/user-attachments/assets/af613d13-382f-4557-bc56-f367f9c6b8f1)
+
 ## 27C160, HiROM, RAM (256K or lower)
+
+![image](https://github.com/user-attachments/assets/000f0d28-3c70-48fc-a413-9bd8246b8da7)
+![image](https://github.com/user-attachments/assets/761abf47-6afe-4bec-9a2b-ce6ec8cb9d24)
 
 ## 27C160, LoROM, RAM (AS6C1008)
 
+![image](https://github.com/user-attachments/assets/a860465f-861e-473d-8936-8edc12032b37)
+![image](https://github.com/user-attachments/assets/e593123c-dc33-40a7-bdab-8ad1d1f6cfe9)
+
 ## 27C160, HiROM, RAM (AS6C1008)
+
+![image](https://github.com/user-attachments/assets/5b770b39-7d7a-4890-a7e0-e49e6cb37f1c)
+![image](https://github.com/user-attachments/assets/6b4865b1-4cf9-4abe-94cd-d367feedd32a)
 
 # UV EPROM for U3
 
