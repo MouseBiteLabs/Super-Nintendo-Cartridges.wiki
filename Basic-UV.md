@@ -40,12 +40,10 @@ Not shown here are examples using my <a href="https://github.com/MouseBiteLabs/R
 
 Ok, I lied, here's one example of the board with the <a href="https://github.com/MouseBiteLabs/ROM-Adapter-Boards/tree/main/29F160%20to%20UV%20EPROM">27C160 drop-in replacement board using 29F160 Flash ROMs</a>.
 
-**Please note that you should *not* connect the /RP pin on the adapter board if you are using it on the Basic UV board.**
-
 ## 29F160 Adapter, HiROM, RAM (256K or lower)
 
 ![image](https://github.com/user-attachments/assets/7e3c0f47-3086-4213-a6c6-115b5d29d763)
-![image](https://github.com/user-attachments/assets/773addc3-1c55-4ce6-a6e3-102806ea3252)
+![image](https://github.com/user-attachments/assets/a538e8c5-201a-4704-9ef6-c6963087363e)
 
 # UV EPROM for U3
 
