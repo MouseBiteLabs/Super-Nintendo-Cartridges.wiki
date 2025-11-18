@@ -21,4 +21,4 @@
 [[Advanced Flash (HiROM)]]                           
 [[Advanced UV]]               
 [[Basic UV]]                                                                                                                       
-[[SA-1]]                         
+[SA-1](https://github.com/MouseBiteLabs/Super-Nintendo-Cartridges/wiki/SA%E2%80%901)                         
