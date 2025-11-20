@@ -1,6 +1,6 @@
-# Programming with the GQ4x4
+# Programming 27C160 and 27C322 with the GQ4x4
 
-This is the most straightforward way to program UV EPROMs, and is my preferred way to program 27C160 and 27C322 chips for the Advanced UV boards.
+This is the most straightforward way to program UV EPROMs 27C160 and 27C322, and is my preferred way to program them.
 
 ## Step 1: Configure the Adapter Board
 
@@ -32,6 +32,10 @@ You can see the ROM data in the "Buffer" tab.
 
 Now click the "Write" button to write the data to the ROM. If programming fails immediately, then you either have a bad chip or a poor connection, or a wrong configuration. If it fails in the middle of programming, then you may have a faulty chip.
 
-# Programming with the T48 and Programming Adapter
+# Programming 27C160 and 27C322 with the T48 and Programming Adapter
 
 See the tutorial in the <a href="https://github.com/MouseBiteLabs/27C322-TL866-Adapter?tab=readme-ov-file">27C322-TL866 Adapter repository</a>. Remember that this adapter still works with the T48 programmer.
+
+# Programming 27C801
+
+Both the GQ4x4 and T48 have native support for this chip, and it's pretty straightforward how to program them, so I won't waste space here explaining it. Generally, programming this chip is the same as the others without the need of any fancy adapters.
