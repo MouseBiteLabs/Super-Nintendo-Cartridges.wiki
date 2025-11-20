@@ -28,11 +28,15 @@ You should test your ROM in an emulator, especially if you patched it. I recomme
 
 Some emulators want the ROM to have a correct checksum, but a SNES console won't care. If you patched a ROM, you might have an incorrect checksum. If that's the case, and you have issues with the emulator, you can use the ROM Utility's "Fix Checksum" feature (boxed in yellow above).
 
-# Step 5: Split the ROM (if Required)
+# Step 5A: Split the ROM (if Required)
 
 If you are using the OSCR to program a Flashable cartridge, you **DO NOT** need to do this. But if you are programming individual chips, and your ROM does not fit on one EPROM/EEPROM, then you will need to split the ROM into sections equal in size to the chips you are using. So for example, a 4 MB game will fit on 2x M29F160 chips, a 6 MB game fits on 2x 27C322 chips, etc. (Note: If the option to split your game into segments tops out at 16 Mbit (2 MB), and you want 4 MB halves, then you need to first expand the ROM by clicking the "Expand ROM" button.)
 
 All you need to do is use the "Split ROM" function boxed in purple in the above screenshot. You will get pop ups with the ROM segments and their names, which you can use with your programmer to load onto the chips.
+
+# Step 5B: SwapBin the ROM (if using 27C801)
+
+If you're using a 27C801 chip on the Basic UV board, you need to SwapBin your ROM file before programming it on the EPROM. Just click the "SwapBin ROM (27C801)" option. The prepared file will be saved with "[swapped]" in the filename.
 
 # Next Steps
 
