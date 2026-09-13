@@ -1,5 +1,5 @@
 # General Information                          
-[[Game Compatibility]]             
+[[Game/Board Compatibility]]             
 [[Troubleshooting Tips]]                                                                  
 [Discord Server](https://discord.gg/Y5aDvCcpbX)   
 
