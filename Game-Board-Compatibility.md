@@ -11,7 +11,7 @@
 
 # Basic UV Board Compatibility
 
-You can use the Basic UV board as a parts-transplant board for the following SNES game boards. Note that the thinner RAM chips will not physically fit, and it's recommended you use new passive components (resistors, capacitors, diodes.
+You can use the Basic UV board as a parts-transplant board for the following SNES game boards. Note that the thinner RAM chips will not physically fit, and it's recommended you use new passive components (resistors, capacitors, diodes).
 
 - SHVC-1A0N-xx
 - SHVC-1A1B-xx
